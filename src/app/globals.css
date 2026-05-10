@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source "../.next/tailwind-styled-safelist.css";
 
 :root {
   --background: #ffffff;

@@ -1,8 +1,9 @@
+import { withTailwindStyled } from "tailwind-styled-v4/next"
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactCompiler: true,
+
 };
 
-export default nextConfig;
+export default withTailwindStyled()(nextConfig)
