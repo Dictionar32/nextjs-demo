@@ -6,4 +6,4 @@ const nextConfig: NextConfig = {
 
 };
 
-export default withTailwindStyled()(nextConfig)
+export default withTailwindStyled({ verbose: true })(nextConfig)

@@ -1,0 +1,9 @@
+{"version":2,"files":{
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\component\\button.tsx": {"mtimeMs":1778475402019.919,"size":1937,"classes":["active:scale-95","bg-white","disabled:cursor-not-allowed","disabled:opacity-50","duration-200","focus:outline-none","focus:ring-2","focus:ring-offset-2","font-medium","gap-2","inline-flex","items-center","justify-center","overflow-hidden","rounded-full","rounded-xl","shadow-md","transition-all"],"hitCount":7,"hash":"e7409b"},
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\component\\tabel\\tabel.styled.ts": {"mtimeMs":1777037834813.3762,"size":2939,"classes":[],"hitCount":7,"hash":"ead3cd"},
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\component\\tabel\\tabel.tsx": {"mtimeMs":1777037817046.6667,"size":2374,"classes":[],"hitCount":7,"hash":"e4b2a7"},
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\component\\checkbox\\checkbox.styled.ts": {"mtimeMs":1777037933974.4949,"size":2388,"classes":[],"hitCount":7,"hash":"14c634"},
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\component\\checkbox\\checkbox.tsx": {"mtimeMs":1777814574105.257,"size":520,"classes":["bg-white","flex","flex-row","gap-[200px"],"hitCount":7,"hash":"ab00b0"},
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\app\\layout.tsx": {"mtimeMs":1777883393726.708,"size":813,"classes":["flex","flex-col","min-h-full"],"hitCount":7,"hash":"3d5a4b"},
+  "C:\\Users\\User\\Desktop\\css-demo-in-rust\\frontend\\src\\app\\page.tsx": {"mtimeMs":1778338704575.8691,"size":374,"classes":[],"hitCount":7,"hash":"227d28"}
+}}
