@@ -14,7 +14,7 @@
     "react-dom": "19.2.4",
     "styled-components": "^6.4.0",
     "tailwind-merge": "^3.5.0",
-    "tailwind-styled-v4": "^5.0.6-canary.0.0.64"
+    "tailwind-styled-v4": "^5.0.6-canary.0.0.66"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

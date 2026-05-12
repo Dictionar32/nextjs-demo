@@ -1,6 +1,7 @@
 "use client";
 import { tw } from "tailwind-styled-v4";
 
+// ─── Button ───────────────────────────────────────────────────────────────────
 export const Button = tw.button({
   base: `
     inline-flex items-center justify-center gap-2
@@ -44,17 +45,31 @@ export const Button = tw.button({
   defaultVariants: { intent: "primary", size: "md" },
 });
 
+// ─── Card ─────────────────────────────────────────────────────────────────────
+// Format "tag:name" → render sebagai <tag>, akses via Card.name
+// Contoh: "div:action" → <div>, pakai <Card.action>
 export const Card = tw.div({
-  base: "rounded-xl bg-white shadow-md overflow-hidden",
+  base: `
+    rounded-xl bg-white shadow-md overflow-hidden
+    text-gray-900
+  `,
   sub: {
-    header: "px-6 py-4 border-b font-semibold",  // → <header> otomatis
-    body: "px-6 py-4",                            // → <span> (bukan semantic tag)
-    footer: "px-6 py-4 border-t text-sm",         // → <footer> otomatis
-    section: { content: "px-6 py-4" },            // → <section> pakai nested format
-    action: "mt-4 flex gap-2",                    // → <span>
+    "header":     "px-6 py-4 border-b font-semibold text-gray-900",
+    "main":       "px-6 py-4 text-gray-700 text-sm",
+    "footer":     "px-6 py-4 border-t text-xs text-gray-400",
+    "div:action": "px-6 py-4 flex gap-3",  // → <div>, akses: Card.action
   },
   states: {
     selected: "ring-2 ring-blue-500",
     disabled: "opacity-50 pointer-events-none",
-  }
-})
+  },
+});
+
+// ─── Layout primitives ────────────────────────────────────────────────────────
+export const PageRoot = tw.div({
+  base: "min-h-full bg-gray-50 flex items-center justify-center p-8",
+});
+
+export const CardStack = tw.div({
+  base: "flex flex-col gap-6 w-full max-w-sm",
+});

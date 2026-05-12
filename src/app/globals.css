@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@source "../.next/tailwind-styled-safelist.css";
+@source "../.next/tw-classes/**";  ← ini yang benar
 
 :root {
   --background: #ffffff;
