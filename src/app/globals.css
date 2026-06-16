@@ -1,5 +1,6 @@
 @import "tailwindcss";
-@source "../.next/tw-classes/**";  ← ini yang benar
+@import "./../../.next/tw-classes/_tw-state-static.css";
+@source "../.next/tw-classes/[!_]*.css";
 
 :root {
   --background: #ffffff;
